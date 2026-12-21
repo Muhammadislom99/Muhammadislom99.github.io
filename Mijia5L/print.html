@@ -4,127 +4,68 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mijia 5L — схема панели для печати</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;600&family=Noto+Sans+SC:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&family=Noto+Sans+SC:wght@400&display=swap">
 <style>
-@page{size:A4 portrait;margin:10mm}
-*{box-sizing:border-box}
-html,body{margin:0;background:#fff;color:#17191c}
-body{font:15px/1.45 Inter,system-ui,sans-serif}
-.page{width:190mm;margin:0 auto;padding:8mm 0}
-h1{font:700 26px/1.1 'Inter Tight',Inter,sans-serif;margin:0 0 2px;letter-spacing:-.01em}
-.sub{margin:0 0 4mm;color:#555}
+@page{size:A4 portrait;margin:12mm}
+html,body{margin:0;background:#fff}
+.page{max-width:186mm;margin:0 auto;padding:10mm 0}
 svg{display:block;width:100%;height:auto}
-.zh{font-family:'Noto Sans SC','WenQuanYi Zen Hei',sans-serif}
-.steps{display:grid;grid-template-columns:1fr 1fr;gap:3mm 6mm;margin-top:3mm;font-size:13px}
-.steps div{border-top:1.5px solid #17191c;padding-top:2mm}
-.steps b{display:block;font:700 14px 'Inter Tight',Inter,sans-serif}
-.steps .zh{font-weight:500}
-.foot{margin-top:3mm;font-size:11px;color:#666}
-.noprint{margin-top:6mm}
-.noprint button{font:600 14px Inter;padding:10px 16px;border-radius:10px;border:1px solid #bbb;background:#f4f4f4;cursor:pointer}
-@media print{.noprint{display:none}.page{padding:0}}
+.noprint{margin-top:6mm;text-align:center}
+.noprint button{font:600 15px Inter,sans-serif;padding:10px 18px;border-radius:10px;border:1px solid #bbb;background:#f4f4f4;cursor:pointer}
+@media print{.noprint{display:none}.page{padding:0}svg{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
 </head>
 <body>
 <div class="page">
-<h1>Mijia 5L — панель управления</h1>
-<p class="sub">Что означает каждая надпись на круглой панели термопота.</p>
-
-<svg viewBox="0 0 1000 960" role="img" aria-label="Схема панели Mijia 5L с подписями на русском">
- <defs>
-  <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
-   <path d="M0 0 10 5 0 10z" fill="#17191c"/>
-  </marker>
-  <radialGradient id="dg" cx="50%" cy="40%" r="60%">
-   <stop offset="0" stop-color="#f7f7f7"/><stop offset="1" stop-color="#dcdddf"/>
-  </radialGradient>
- </defs>
- <style>
-  .btn{fill:#fff;stroke:#17191c;stroke-width:3}
-  .bt{font:500 38px 'Noto Sans SC','WenQuanYi Zen Hei',sans-serif;fill:#17191c;text-anchor:middle;dominant-baseline:central}
-  .cap{font:400 22px 'Noto Sans SC','WenQuanYi Zen Hei',sans-serif;fill:#444;text-anchor:middle}
-  .md{font:500 24px 'Noto Sans SC','WenQuanYi Zen Hei',sans-serif;fill:#17191c;text-anchor:middle}
-  .dig{font:700 150px 'Inter Tight',Inter,sans-serif;fill:#17191c;text-anchor:middle;dominant-baseline:central}
-  .sm{font:500 26px Inter,sans-serif;fill:#17191c}
-  .smz{font:400 22px 'Noto Sans SC','WenQuanYi Zen Hei',sans-serif;fill:#17191c}
-  .box{fill:#fff;stroke:#17191c;stroke-width:2.5}
-  .lb{font:700 23px 'Inter Tight',Inter,sans-serif;fill:#17191c;text-anchor:middle}
-  .ar{stroke:#17191c;stroke-width:2.5;fill:none;marker-end:url(#ah)}
- </style>
-
- <!-- disc -->
- <circle cx="500" cy="520" r="300" fill="url(#dg)" stroke="#9a9ca0" stroke-width="3"/>
-
- <!-- buttons -->
- <circle class="btn" cx="500" cy="310" r="68"/><text class="bt" x="500" y="310">烧水</text>
- <text class="cap" x="500" y="408">长按除氯</text>
- <circle class="btn" cx="275" cy="520" r="68"/><text class="bt" x="275" y="520">风冷</text>
- <circle class="btn" cx="725" cy="520" r="68"/><text class="bt" x="725" y="520">模式</text>
- <text class="cap" x="500" y="654">长按解锁</text>
- <circle class="btn" cx="500" cy="740" r="68"/><text class="bt" x="500" y="740">出水</text>
-
- <!-- display -->
- <text class="md" x="400" y="452">自来水</text>
- <text class="md" x="500" y="452">纯净水</text>
- <text class="md" x="600" y="452">凉白开</text>
- <text class="sm" x="372" y="540" text-anchor="middle">Cl</text>
- <text class="dig" x="500" y="540">22</text>
- <text class="sm" x="598" y="518">°C</text>
- <text class="smz" x="598" y="565">当前</text>
-
- <!-- callouts: top -->
- <rect class="box" x="370" y="20" width="260" height="80" rx="14"/>
- <text class="lb" x="500" y="54">Кипячение</text><text class="lb" x="500" y="83">воды</text>
- <path class="ar" d="M500 100V236"/>
-
- <!-- right column -->
- <rect class="box" x="735" y="120" width="255" height="110" rx="14"/>
- <text class="lb" x="862" y="157">Удерживать</text><text class="lb" x="862" y="186">для удаления</text><text class="lb" x="862" y="215">хлора</text>
- <path class="ar" d="M760 230L568 392"/>
-
- <rect class="box" x="760" y="270" width="230" height="80" rx="14"/>
- <text class="lb" x="875" y="303">Кипячёная</text><text class="lb" x="875" y="332">и охлаждённая</text>
- <path class="ar" d="M790 350L630 430"/>
-
- <rect class="box" x="800" y="625" width="190" height="56" rx="14"/>
- <text class="lb" x="895" y="661">Режим</text>
- <path class="ar" d="M840 625L768 580"/>
-
- <rect class="box" x="760" y="760" width="230" height="80" rx="14"/>
- <text class="lb" x="875" y="793">Текущая</text><text class="lb" x="875" y="822">температура</text>
- <path class="ar" d="M800 760L632 580"/>
-
- <!-- left column -->
- <rect class="box" x="10" y="160" width="230" height="80" rx="14"/>
- <text class="lb" x="125" y="193">Очищенная</text><text class="lb" x="125" y="222">вода</text>
- <path class="ar" d="M240 215L425 392L462 434"/>
-
- <rect class="box" x="10" y="290" width="230" height="80" rx="14"/>
- <text class="lb" x="125" y="323">Водопроводная</text><text class="lb" x="125" y="352">вода</text>
- <path class="ar" d="M228 370L376 430"/>
-
- <rect class="box" x="10" y="630" width="230" height="80" rx="14"/>
- <text class="lb" x="125" y="663">Охлаждение</text><text class="lb" x="125" y="692">воздухом</text>
- <path class="ar" d="M200 630L240 590"/>
-
- <rect class="box" x="10" y="760" width="250" height="80" rx="14"/>
- <text class="lb" x="135" y="793">Удерживать для</text><text class="lb" x="135" y="822">разблокировки</text>
- <path class="ar" d="M260 778L438 660"/>
-
- <!-- bottom -->
- <rect class="box" x="370" y="870" width="260" height="62" rx="14"/>
- <text class="lb" x="500" y="910">Подача воды</text>
- <path class="ar" d="M500 870V818"/>
+<svg viewBox="0 0 960 940" role="img" aria-label="Схема панели Mijia 5L с подписями на русском">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d8d8d"/><stop offset=".25" stop-color="#5c5c5c"/><stop offset="1" stop-color="#3d3d3d"/></linearGradient>
+ <radialGradient id="disc" cx="45%" cy="30%" r="75%"><stop offset="0" stop-color="#b9b9b9"/><stop offset=".6" stop-color="#9a9a9a"/><stop offset="1" stop-color="#7a7a7a"/></radialGradient>
+ <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-opacity=".45"/></filter>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#3a3a3a"/></marker>
+ <marker id="ahw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#4a4a4a"/></marker>
+ <clipPath id="fr"><rect x="0" y="0" width="960" height="940"/></clipPath>
+</defs>
+<style>
+ .btn{fill:none;stroke:#2e2e2e;stroke-width:2.5}
+ .bt{font:400 34px 'Noto Sans SC','WenQuanYi Zen Hei',sans-serif;fill:#2a2a2a;text-anchor:middle;dominant-baseline:central}
+ .cap{font:600 17px Inter,'DejaVu Sans',sans-serif;fill:#2a2a2a;text-anchor:middle}
+ .in{font:600 15px Inter,'DejaVu Sans',sans-serif;fill:#f4f4f4;text-anchor:middle}
+ .led{fill:#fbfbfb;filter:url(#glow)}
+ .ledt{fill:#fbfbfb;filter:url(#glow);font:400 34px Inter,'DejaVu Sans',sans-serif}
+ .ledz{fill:#fbfbfb;filter:url(#glow);font:400 24px 'Noto Sans SC','WenQuanYi Zen Hei',sans-serif}
+ .call rect{fill:#f3f3f3;stroke:#2a2a2a;stroke-width:2.5;filter:url(#sh)}
+ .call text{font:700 22px Inter,'DejaVu Sans',sans-serif;fill:#151515;text-anchor:middle}
+ .ar{stroke:#3a3a3a;stroke-width:4;fill:none;marker-end:url(#ah)}
+ .arw{stroke:#4a4a4a;stroke-width:2.5;fill:none;marker-end:url(#ahw)}
+</style>
+<g clip-path="url(#fr)">
+ <rect width="960" height="940" fill="url(#bg)"/>
+ <ellipse cx="470" cy="680" rx="540" ry="570" fill="url(#disc)"/>
+ <ellipse cx="470" cy="680" rx="540" ry="570" fill="none" stroke="#c9c9c9" stroke-width="3" opacity=".6"/>
+</g>
+<circle class="btn" cx="487" cy="153" r="55"/><text class="bt" x="487" y="153">烧水</text>
+<text class="cap" x="487" y="232">Удерживать</text><text class="cap" x="487" y="252">для удаления</text><text class="cap" x="487" y="272">хлора</text>
+<circle class="btn" cx="168" cy="415" r="62"/><text class="bt" x="168" y="415">风冷</text>
+<circle class="btn" cx="790" cy="442" r="62"/><text class="bt" x="790" y="442">模式</text>
+<circle class="btn" cx="437" cy="728" r="62"/><text class="bt" x="437" y="728">出水</text>
+<text class="cap" x="470" y="622">Удерживать</text><text class="cap" x="470" y="642">для разблокировки</text>
+<text class="in" x="322" y="322">Водопроводная</text><text class="in" x="322" y="342">вода</text>
+<text class="in" x="470" y="324">Очищенная</text><text class="in" x="470" y="344">вода</text>
+<text class="in" x="645" y="328">Кипячёная</text><text class="in" x="645" y="348">и охлаждённая</text><text class="in" x="645" y="368">вода</text>
+<path class="arw" d="M345 350L372 376"/><path class="arw" d="M468 350L465 378"/><path class="arw" d="M610 378L588 396"/>
+<g class="led"><polygon points="376.0,377.0 384.0,365.0 436.0,365.0 444.0,377.0 436.0,389.0 384.0,389.0"/><polygon points="448.0,381.0 460.0,389.0 460.0,444.0 448.0,456.0 436.0,444.0 436.0,389.0"/><polygon points="376.0,460.0 384.0,448.0 436.0,448.0 444.0,460.0 436.0,472.0 384.0,472.0"/><polygon points="372.0,464.0 384.0,476.0 384.0,531.0 372.0,539.0 360.0,531.0 360.0,476.0"/><polygon points="376.0,543.0 384.0,531.0 436.0,531.0 444.0,543.0 436.0,555.0 384.0,555.0"/><polygon points="494.0,377.0 502.0,365.0 554.0,365.0 562.0,377.0 554.0,389.0 502.0,389.0"/><polygon points="566.0,381.0 578.0,389.0 578.0,444.0 566.0,456.0 554.0,444.0 554.0,389.0"/><polygon points="494.0,460.0 502.0,448.0 554.0,448.0 562.0,460.0 554.0,472.0 502.0,472.0"/><polygon points="490.0,464.0 502.0,476.0 502.0,531.0 490.0,539.0 478.0,531.0 478.0,476.0"/><polygon points="494.0,543.0 502.0,531.0 554.0,531.0 562.0,543.0 554.0,555.0 502.0,555.0"/></g>
+<text class="ledt" x="250" y="540">Cl</text>
+<text class="ledt" x="610" y="428">°C</text>
+<text class="ledz" x="596" y="485">当前</text>
+<g class="call"><rect x="420" y="18" width="150" height="82" rx="12"/><text x="495" y="51">Кипячение</text><text x="495" y="81">воды</text></g><path class="ar" d="M497 100L491 124"/>
+<g class="call"><rect x="610" y="130" width="195" height="112" rx="12"/><text x="707" y="163">Удерживать</text><text x="707" y="193">для удаления</text><text x="707" y="223">хлора</text></g><path class="ar" d="M614 190L556 214"/>
+<g class="call"><rect x="92" y="230" width="160" height="82" rx="12"/><text x="172" y="263">Охлаждение</text><text x="172" y="293">воздухом</text></g><path class="ar" d="M160 312L158 346"/>
+<g class="call"><rect x="795" y="272" width="110" height="52" rx="12"/><text x="850" y="305">Режим</text></g><path class="ar" d="M846 324L830 374"/>
+<g class="call"><rect x="680" y="530" width="215" height="82" rx="12"/><text x="787" y="563">Текущая</text><text x="787" y="593">температура</text></g><path class="ar" d="M700 530L640 440"/>
+<g class="call"><rect x="305" y="865" width="245" height="52" rx="12"/><text x="427" y="898">Подача воды</text></g><path class="ar" d="M432 865L434 800"/>
 </svg>
-
-<div class="steps">
- <div><b>Вскипятить</b>Коротко нажать <span class="zh">烧水</span>. Удерживать <span class="zh">烧水</span> — кипячение дольше, чтобы удалить хлор (для воды из крана).</div>
- <div><b>Налить</b>Удерживать <span class="zh">出水</span> 2–3 секунды, пока не снимется блокировка, затем коротко нажать <span class="zh">出水</span>. Ещё одно нажатие — остановить.</div>
- <div><b>Выбрать воду</b><span class="zh">模式</span> переключает по кругу: <span class="zh">自来水</span> → <span class="zh">纯净水</span> → <span class="zh">凉白开</span>. Выбранный режим светится.</div>
- <div><b>Быстро остудить</b><span class="zh">风冷</span> включает вентилятор, кипяток остывает быстрее.</div>
-</div>
-<p class="foot">Время удержания примерное. Без действий блокировка налива включается снова.</p>
-
 <div class="noprint"><button onclick="print()">Распечатать</button></div>
 </div>
 </body>
